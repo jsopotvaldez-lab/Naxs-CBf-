@@ -1,0 +1,11 @@
+{
+  "geode": "v5.11.2",
+  "gd": {
+    "android": "2.2081"
+  },
+  "id": "naxs.cbf",
+  "name": "NAX CBF",
+  "version": "v1.0.0",
+  "developer": "Naxs",
+  "description": "CBF and adjustable input buffer"
+}
